@@ -10,18 +10,6 @@
   },
   "contributors": [
     {
-      "id": "c_1797810320757",
-      "name": "علي محمد",
-      "phone": "776768",
-      "currency": "YER",
-      "pledged": 688895,
-      "initialPaid": 6530,
-      "dest": "العمقي",
-      "notes": "",
-      "payments": [],
-      "receiptKey": null
-    },
-    {
       "id": "c_1797729053964",
       "name": "انور الدباء",
       "phone": "775740182",
@@ -84,5 +72,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:45:21.752Z"
+  "syncedAt": "2026-12-20T23:46:43.221Z"
 }
