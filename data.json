@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797798793737",
+      "name": "علي محسن صالح",
+      "phone": "774867561",
+      "currency": "YER",
+      "pledged": 200000,
+      "initialPaid": 50000,
+      "dest": "القطيبي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797729053964",
       "name": "انور الدباء",
       "phone": "775740182",
@@ -53,5 +65,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T20:32:26.369Z"
+  "syncedAt": "2026-12-20T20:33:15.056Z"
 }
