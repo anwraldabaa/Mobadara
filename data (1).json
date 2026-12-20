@@ -6,51 +6,23 @@
   },
   "templates": {
     "paid": "الأخ/الأخت {name}، جزاكم الله خيرًا على سداد مساهمتكم الكاملة ({paid} {currency}) في مبادرة إصلاح طريق النادرة_دمت.",
-    "follow": "الأخ/الأخت {name}، نشكركم على مساهمتكم ({paid} {currency} من {pledged} {currency}) في مبادرة إصلاح طريق النادرة_دمت، ونسأل الله التوفيق."
+    "follow": "الأخ/الأخت {name}، نشكركم على مساهمتكم ({paid} {currency} من {pledged} {currency}) في مبادرة إصلاح طريق النادرة_دمت."
   },
   "contributors": [
     {
-      "id": "c_1797729053964",
-      "name": "انور الدباء",
-      "phone": "775740182",
+      "id": "c_1797731314965",
+      "name": "احمد علي صالح",
+      "phone": "77775",
       "currency": "YER",
       "pledged": 500000,
-      "initialPaid": 20000,
-      "dest": "الكريمي",
+      "initialPaid": 80000,
+      "dest": "القطيبي",
       "notes": "",
       "payments": [],
       "receiptKey": null
     }
   ],
   "expenses": [],
-  "socialAccounts": [
-    {
-      "id": "a_1797725505639",
-      "platform": "فيسبوك",
-      "label": "المدير الاعلامي",
-      "handle": "",
-      "url": "https://www.facebook.com/share/1ADgNxxPs5/",
-      "notes": "",
-      "active": true
-    },
-    {
-      "id": "a_1797726253814",
-      "platform": "فيسبوك",
-      "label": "محمد خالد بابكر",
-      "handle": "",
-      "url": "https://www.facebook.com/share/1Fci8Qqzhk/",
-      "notes": "",
-      "active": true
-    },
-    {
-      "id": "a_1797726535622",
-      "platform": "فيسبوك",
-      "label": "محمد بابكر",
-      "handle": "",
-      "url": "https://www.facebook.com/share/1Fci8Qqzhk/",
-      "notes": "اعلامي المبادرة",
-      "active": true
-    }
-  ],
-  "syncedAt": "2026-12-20T01:12:24.411Z"
+  "socialAccounts": [],
+  "syncedAt": "2026-12-20T01:48:51.694Z"
 }
