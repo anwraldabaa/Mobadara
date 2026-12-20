@@ -10,18 +10,6 @@
   },
   "contributors": [
     {
-      "id": "c_1797808577553",
-      "name": "علي ناصر مزهر",
-      "phone": "776758764",
-      "currency": "SAR",
-      "pledged": 5000,
-      "initialPaid": 3000,
-      "dest": "الكريمي",
-      "notes": "",
-      "payments": [],
-      "receiptKey": null
-    },
-    {
       "id": "c_1797801284344",
       "name": "ناصر علي عطاء",
       "phone": "7766458755",
@@ -111,5 +99,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:16:18.700Z"
+  "syncedAt": "2026-12-20T23:17:28.732Z"
 }
