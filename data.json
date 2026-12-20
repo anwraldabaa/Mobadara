@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797801284344",
+      "name": "ناصر علي عطاء",
+      "phone": "7766458755",
+      "currency": "YER",
+      "pledged": 600000,
+      "initialPaid": 200000,
+      "dest": "العمقي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797800422821",
       "name": "علی محمد علي النهاري",
       "phone": "775765974",
@@ -47,6 +59,15 @@
     }
   ],
   "expenses": [
+    {
+      "id": "e_1797809223418",
+      "title": "نحنح",
+      "category": "مواد بناء وإسفلت",
+      "currency": "USD",
+      "amount": 500,
+      "date": "2026-12-21",
+      "receiptKey": null
+    },
     {
       "id": "e_1797803611859",
       "title": "66",
@@ -87,5 +108,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:29:18.071Z"
+  "syncedAt": "2026-12-20T23:29:25.177Z"
 }
