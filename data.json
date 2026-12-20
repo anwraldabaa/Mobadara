@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797808402393",
+      "name": "علي محمد سالم",
+      "phone": "776740",
+      "currency": "YER",
+      "pledged": 6600000,
+      "initialPaid": 60000,
+      "dest": "العمقي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797801284344",
       "name": "ناصر علي عطاء",
       "phone": "7766458755",
@@ -99,5 +111,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:12:44.274Z"
+  "syncedAt": "2026-12-20T23:13:23.523Z"
 }
