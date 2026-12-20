@@ -58,7 +58,17 @@
       "receiptKey": null
     }
   ],
-  "expenses": [],
+  "expenses": [
+    {
+      "id": "e_1797803611859",
+      "title": "66",
+      "category": "مواد بناء وإسفلت",
+      "currency": "YER",
+      "amount": 3000,
+      "date": "2026-12-21",
+      "receiptKey": null
+    }
+  ],
   "suppliers": [],
   "socialAccounts": [
     {
@@ -89,5 +99,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T21:15:32.669Z"
+  "syncedAt": "2026-12-20T21:55:24.056Z"
 }
