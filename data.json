@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797809741288",
+      "name": "علي",
+      "phone": "77687",
+      "currency": "YER",
+      "pledged": 6000,
+      "initialPaid": 600,
+      "dest": "العمقي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797800422821",
       "name": "علی محمد علي النهاري",
       "phone": "775765974",
@@ -17,6 +29,18 @@
       "pledged": 500000,
       "initialPaid": 250000,
       "dest": "كاش / صراف",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
+      "id": "c_1797798793737",
+      "name": "علي محسن صالح",
+      "phone": "774867561",
+      "currency": "YER",
+      "pledged": 200000,
+      "initialPaid": 50000,
+      "dest": "القطيبي",
       "notes": "",
       "payments": [],
       "receiptKey": null
@@ -84,5 +108,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:35:16.877Z"
+  "syncedAt": "2026-12-20T23:35:41.941Z"
 }
