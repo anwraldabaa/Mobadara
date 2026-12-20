@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797809083567",
+      "name": "ناصر مزهر",
+      "phone": "776765",
+      "currency": "USD",
+      "pledged": 5000,
+      "initialPaid": 2000,
+      "dest": "كاش / صراف",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797801284344",
       "name": "ناصر علي عطاء",
       "phone": "7766458755",
@@ -99,5 +111,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:24:07.583Z"
+  "syncedAt": "2026-12-20T23:24:44.482Z"
 }
