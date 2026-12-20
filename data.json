@@ -10,13 +10,13 @@
   },
   "contributors": [
     {
-      "id": "c_1797798793737",
-      "name": "علي محسن صالح",
-      "phone": "774867561",
+      "id": "c_1797800422821",
+      "name": "علی محمد علي النهاري",
+      "phone": "775765974",
       "currency": "YER",
-      "pledged": 200000,
-      "initialPaid": 50000,
-      "dest": "القطيبي",
+      "pledged": 500000,
+      "initialPaid": 250000,
+      "dest": "كاش / صراف",
       "notes": "",
       "payments": [],
       "receiptKey": null
@@ -84,5 +84,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:34:30.650Z"
+  "syncedAt": "2026-12-20T23:34:40.052Z"
 }
