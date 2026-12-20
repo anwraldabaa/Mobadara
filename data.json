@@ -22,13 +22,13 @@
       "receiptKey": null
     },
     {
-      "id": "c_1797729053964",
-      "name": "انور الدباء",
-      "phone": "775740182",
+      "id": "c_1797798793737",
+      "name": "علي محسن صالح",
+      "phone": "774867561",
       "currency": "YER",
-      "pledged": 500000,
-      "initialPaid": 20000,
-      "dest": "الكريمي",
+      "pledged": 200000,
+      "initialPaid": 50000,
+      "dest": "القطيبي",
       "notes": "",
       "payments": [],
       "receiptKey": null
@@ -84,5 +84,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:34:51.314Z"
+  "syncedAt": "2026-12-20T23:35:13.653Z"
 }
