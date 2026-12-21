@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797811999374",
+      "name": "علي محمد",
+      "phone": "",
+      "currency": "USD",
+      "pledged": 3000,
+      "initialPaid": 1000,
+      "dest": "الكريمي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797729053964",
       "name": "انور الدباء",
       "phone": "775740182",
@@ -72,5 +84,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-20T23:51:51.281Z"
+  "syncedAt": "2026-12-21T00:13:20.413Z"
 }
