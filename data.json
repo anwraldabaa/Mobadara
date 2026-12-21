@@ -10,6 +10,18 @@
   },
   "contributors": [
     {
+      "id": "c_1797812945520",
+      "name": "Saleh",
+      "phone": "776765",
+      "currency": "YER",
+      "pledged": 6950,
+      "initialPaid": 3695,
+      "dest": "العمقي",
+      "notes": "",
+      "payments": [],
+      "receiptKey": null
+    },
+    {
       "id": "c_1797811999374",
       "name": "علي محمد",
       "phone": "",
@@ -84,5 +96,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-21T00:21:08.555Z"
+  "syncedAt": "2026-12-21T00:29:06.474Z"
 }
