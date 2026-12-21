@@ -48,15 +48,6 @@
   ],
   "expenses": [
     {
-      "id": "e_1797809223418",
-      "title": "نحنح",
-      "category": "مواد بناء وإسفلت",
-      "currency": "USD",
-      "amount": 500,
-      "date": "2026-12-21",
-      "receiptKey": null
-    },
-    {
       "id": "e_1797803611859",
       "title": "66",
       "category": "مواد بناء وإسفلت",
@@ -96,5 +87,5 @@
       "active": true
     }
   ],
-  "syncedAt": "2026-12-21T00:31:54.725Z"
+  "syncedAt": "2026-12-21T00:33:14.291Z"
 }
